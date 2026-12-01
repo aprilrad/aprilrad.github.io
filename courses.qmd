@@ -1,0 +1,6 @@
+---
+title: "Courses"
+format: html
+---
+
+Here are some courses I've taken at UBC:

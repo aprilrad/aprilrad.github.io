@@ -1,11 +1,17 @@
 ---
-title: "aprilrad.github.io"
+title: "April Radford"
+about:
+  template: jolla
+  image: images/headshot.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/aprilrad
 ---
 
-This is a Quarto website.
+## **Education**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+\*University of Utah
 
-```{r}
-1 + 1
+```         
 ```

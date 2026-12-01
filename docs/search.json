@@ -2,8 +2,22 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "aprilrad.github.io",
+    "title": "April Radford",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "*University of Utah"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "April Radford",
+    "section": "",
+    "text": "*University of Utah"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Here are some courses I’ve taken at UBC:"
   }
 ]
