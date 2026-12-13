@@ -3,7 +3,8 @@ project:
   output-dir: docs
 
 website:
-  title: "Welcome"
+  title: "April Radford"
+  favicon: images/favicon.svg
   navbar:
     background: primary
     search: true
@@ -11,17 +12,18 @@ website:
       - href: index.qmd
         text: Home
         icon: house-door-fill
+      - href: cv.qmd
+        text: CV
+      - text: Research
+        menu:
+          - href: research.qmd
+            text: Publications and presentations
+          - href: projects1.qmd
+            text: Projects
       - href: courses.qmd
         text: Courses
-        
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    theme: [cosmo, styles.scss]
     toc: true
-
-editor: visual
-

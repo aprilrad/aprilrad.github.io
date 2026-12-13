@@ -1,0 +1,9 @@
+---
+title: "Utah juniper dendrochronology"
+description: "Tree-ring chronology from Utah's West Desert"
+order: 3
+---
+
+## Approach
+
+Collected, processed and crossdated *Juniperus osteosperma* samples to build a ring-width chronology.

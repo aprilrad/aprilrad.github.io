@@ -1,0 +1,9 @@
+---
+title: "Detecting forest mortality from space"
+description: "EMIT imaging spectroscopy, San Juan National Forest"
+order: 2
+---
+
+## Approach
+
+Spectral unmixing of EMIT data to detect and quantify mortality and evaluate its environmental drivers.

@@ -1,17 +1,29 @@
 ---
 title: "April Radford"
+toc: false
 about:
   template: jolla
   image: images/headshot.jpg
   links:
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/aprilrad
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/april-radford
+    - icon: envelope
+      text: Email
+      href: mailto:april.radford@ubc.ca
 ---
 
-## **Education**
+I am an MSc Geography student at the University of British Columbia, working in remote sensing and forest science.
 
-University of Utah
+::: {.callout-note title="Current research"}
+My thesis examines how forest structure influences fire spread across British Columbia.
+:::
 
-```         
-```
+## Education
+
+**University of British Columbia**: MSc Geography (current)
+
+**University of Utah**: BSc Geography, *Summa Cum Laude* (2020–2024)

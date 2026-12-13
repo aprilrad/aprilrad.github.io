@@ -1,0 +1,13 @@
+/*-- scss:defaults --*/
+$body-bg: #fbfcfa;
+$body-color: #1f2a24;
+$primary: #1f5c46;
+$link-color: #1f5c46;
+$navbar-bg: #173f31;
+$navbar-fg: #ffffff;
+$headings-font-family: Georgia, serif;
+
+/*-- scss:rules --*/
+h2 { border-bottom: 2px solid #b4463c; padding-bottom: .25rem; margin-top: 2rem; }
+.about-image { border: 3px solid $primary; }
+thead th { background: #e4eee8; }

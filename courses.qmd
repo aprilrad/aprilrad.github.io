@@ -1,6 +1,24 @@
 ---
-title: "Courses"
+title: "Featured Coursework"
 format: html
 ---
 
-Here are some courses I've taken at UBC:
+**Field Courses:**
+
+**Geospatial Field Methods** -- Salt Lake City, UT (University of Utah) Fall 2023
+
+-   Used GPS/GNSS, unmanned aerial systems, and field surveying techniques 
+
+-   Covered geospatial field instrumentation, data processing, spatial analysis and visualization using ESRI products, Agisoft, ENVI, Trimble, etc
+
+**North American Dendroecological Fieldweek** -- Incline Village, NV July 2023
+
+-   Collected, processed and analyzed tree ring data to study climate history of North Lake Tahoe, NV
+
+-   Intensive, hands-on field training in dendrochronology and ecological field methods.
+
+-   Used increment borers, crossdating techniques, and statistical analysis of tree-ring data.
+
+**Range Creek Field School** -- Range Creek Canyon, UT (University of Utah) June 2022
+
+-   Used paleoenvironmental and archaeological techniques including dendrochronology, packrat midden analysis, surveying and excavation

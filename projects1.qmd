@@ -1,0 +1,12 @@
+---
+title: "Projects"
+toc: false
+listing:
+  contents: projects
+  type: grid
+  sort: "order"
+  fields: [title, description]
+---
+
+Research projects in remote sensing and forest science.
+---

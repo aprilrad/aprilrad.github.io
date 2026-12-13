@@ -1,0 +1,51 @@
+---
+title: "Curriculum Vitae"
+---
+
+## Education
+
+**MSc Geography**, University of British Columbia (current)
+
+**BSc Geography**, University of Utah (2020–2024), GPA 4.0/4.0\
+Minor in Environmental and Sustainability Studies; certificates in Applied GIS and Climate Change
+
+## Experience
+
+### Research Technician
+DYCE Lab, University of Utah, June 2024 – Present
+
+- Developed remote sensing and machine learning methods to detect individual-tree mortality
+- Analyzed EMIT imaging spectroscopy data using high performance computing
+
+### Research Assistant
+Power Paleoecology Lab, May – November 2024
+
+- Conducted charcoal analysis for paleofire reconstructions
+
+### GIS Intern
+Salt Lake City Corporation, January – September 2024
+
+- Collected and analyzed field data for transportation asset management
+
+## Field courses
+
+- Geospatial Field Methods, University of Utah (2023)
+- North American Dendroecological Fieldweek (2023)
+- Range Creek Field School (2022)
+
+## Skills
+
+| Area | Tools and methods |
+|:-----|:------------------|
+| GIS and remote sensing | ArcGIS Pro, QGIS, ENVI, Google Earth Engine, UAS |
+| Programming | Python, R, machine learning, high performance computing |
+| Field and lab | Dendrochronology, sediment coring, charcoal and pollen analysis |
+| Certification | FAA Part 107 remote pilot |
+
+: {.striped .hover tbl-colwidths="[30,70]"}
+
+## Awards
+
+- Undergraduate Research Scholar Designation (2024)
+- Wilkes Scholar (2023)
+- Dean's List (2020–2024)

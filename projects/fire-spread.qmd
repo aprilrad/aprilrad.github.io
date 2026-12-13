@@ -1,0 +1,9 @@
+---
+title: "Forest structure and fire spread"
+description: "MSc thesis, in progress"
+order: 1
+---
+
+## Question
+
+How does forest structure influence fire spread across British Columbia?
