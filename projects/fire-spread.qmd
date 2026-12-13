@@ -7,3 +7,17 @@ order: 1
 ## Question
 
 How does forest structure influence fire spread across British Columbia?
+
+## Finding LiDAR data for BC fire perimeters
+
+While in the early stages of this project, I built an R Shiny dashboard that looks up an NBAC fire by ID and year, maps its LidarBC airborne lidar tiles, and provides their download links.
+
+```{=html}
+<iframe src="https://aprilrad.shinyapps.io/lidar_dashboard/"
+        title="BC fire lidar lookup dashboard"
+        width="100%" height="700"
+        style="border: 1px solid #ccc; border-radius: 6px;"
+        loading="lazy"></iframe>
+```
+
+[Open the app in a new tab](https://aprilrad.shinyapps.io/lidar_dashboard/){target="_blank"}

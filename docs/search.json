@@ -172,5 +172,12 @@
     "title": "Utah juniper dendrochronology",
     "section": "",
     "text": "Collected, processed and crossdated Juniperus osteosperma samples to build a ring-width chronology."
+  },
+  {
+    "objectID": "projects/fire-spread.html#finding-lidar-data-for-bc-fire-perimeters",
+    "href": "projects/fire-spread.html#finding-lidar-data-for-bc-fire-perimeters",
+    "title": "Forest structure and fire spread",
+    "section": "Finding LiDAR data for BC fire perimeters",
+    "text": "Finding LiDAR data for BC fire perimeters\nWhile in the early stages of this project, I built an R Shiny dashboard that looks up an NBAC fire by ID and year, maps its LidarBC airborne lidar tiles, and provides their download links.\n\nOpen the app in a new tab"
   }
 ]
