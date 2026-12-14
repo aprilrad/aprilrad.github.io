@@ -6,11 +6,12 @@ title: "Publications and presentations"
 
 **Radford, A.**, Campbell, M., Marambe, Y., Dennison, P., Anderegg, W., Liang, W., Bullock, E., Wang, J. (In Review). Quantifying forest health and mortality using imaging spectroscopy data from EMIT in the southern Rocky Mountains. *Environmental Research: Ecology*.
 
-Rhee, G., Thatcher, D., Warnick, K., Carrell, J., Ford, A., George, J., Harris, V., Lemis, P., **Radford, A.**, Maxwell, R. S., & Harley, G. L. (2025). Topographic setting drives the imprint of the Madden–Julian Oscillation (MJO) on tree growth in the northern Sierra Nevada. *International Journal of Climatology*, e70162. <https://doi.org/10.1002/joc.70162>
+Campbell, M. J., Wang, J. A., Marambe, Y., **Radford, A.**, Ameh, A., Anderegg, W. R. L., & Dennison, P. E. (2026). TreeMortNet: A convolutional neural network for mapping individual tree mortality across forest types of the Western United States **\[Preprint\]**. *SSRN*. <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6128975>
+
+Rhee, G., Thatcher, D., Warnick, K., Carrell, J., Ford, A., George, J., Harris, V., Lemis, P., **Radford, A.**, Maxwell, R. S., & Harley, G. L. (2025). Topographic setting drives the imprint of the Madden--Julian Oscillation (MJO) on tree growth in the northern Sierra Nevada. *International Journal of Climatology*, e70162. <https://doi.org/10.1002/joc.70162>
 
 ## Selected presentations
 
-- *Quantifying forest health and mortality using imaging spectroscopy data from EMIT in the southern Rocky Mountains*.
-American Geophysical Union, 2026
-- *Monitoring forest health and mortality using EMIT imaging spectroscopy data in the San Juan National Forest, Colorado*. American Association of Geographers, March 2026
-- *Dendrochronology of West Desert Utah Juniper*. American Quaternary Association, August 2024
+-   *Quantifying forest health and mortality using imaging spectroscopy data from EMIT in the southern Rocky Mountains*. American Geophysical Union, 2026
+-   *Monitoring forest health and mortality using EMIT imaging spectroscopy data in the San Juan National Forest, Colorado*. American Association of Geographers, March 2026
+-   *Dendrochronology of West Desert Utah Juniper*. American Quaternary Association, August 2024
