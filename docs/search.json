@@ -1,67 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "April Radford",
-    "section": "",
-    "text": "I am an MSc Geography student at the University of British Columbia, working in remote sensing and forest science."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "April Radford",
-    "section": "Education",
-    "text": "Education\nUniversity of British Columbia: MSc Geography (current)\nUniversity of Utah: BSc Geography, Summa Cum Laude (2020–2024)"
-  },
-  {
-    "objectID": "additionalpages/sewing.html",
-    "href": "additionalpages/sewing.html",
-    "title": "Sewing",
-    "section": "",
-    "text": "I like to sew",
-    "crumbs": [
-      "Sewing"
-    ]
-  },
-  {
-    "objectID": "additionalpages/hobbies.html",
-    "href": "additionalpages/hobbies.html",
-    "title": "Welcome",
-    "section": "",
-    "text": "title: “Hobbies”\nformat: html\n\nsome hobbies",
-    "crumbs": [
-      "hobbies.html"
-    ]
-  },
-  {
-    "objectID": "courses.html",
-    "href": "courses.html",
-    "title": "Featured Coursework",
-    "section": "",
-    "text": "Field Courses:\nGeospatial Field Methods – Salt Lake City, UT (University of Utah) Fall 2023\n\nUsed GPS/GNSS, unmanned aerial systems, and field surveying techniques \nCovered geospatial field instrumentation, data processing, spatial analysis and visualization using ESRI products, Agisoft, ENVI, Trimble, etc\n\nNorth American Dendroecological Fieldweek – Incline Village, NV July 2023\n\nCollected, processed and analyzed tree ring data to study climate history of North Lake Tahoe, NV\nIntensive, hands-on field training in dendrochronology and ecological field methods.\nUsed increment borers, crossdating techniques, and statistical analysis of tree-ring data.\n\nRange Creek Field School – Range Creek Canyon, UT (University of Utah) June 2022\n\nUsed paleoenvironmental and archaeological techniques including dendrochronology, packrat midden analysis, surveying and excavation"
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "April Radford",
-    "section": "Experience",
-    "text": "Experience\nResearch Technician, DYCE Lab, University of Utah (June 2024 – Present)\n\nDeveloped remote sensing and machine learning methods to detect individual-tree mortality\nAnalyzed EMIT imaging spectroscopy data using high performance computing\n\nResearch Assistant, Power Paleoecology Lab (May – November 2024)\n\nConducted charcoal analysis for paleofire reconstructions and collected lake sediment cores\n\nGIS Intern, Salt Lake City Corporation (January – September 2024)\n\nCollected and analyzed field data for transportation asset management"
-  },
-  {
-    "objectID": "index.html#publications",
-    "href": "index.html#publications",
-    "title": "April Radford",
-    "section": "Publications",
-    "text": "Publications\nRhee, G., Thatcher, D., Warnick, K., Carrell, J., Ford, A., George, J., Harris, V., Lemis, P., Radford, A., Maxwell, R. S., & Harley, G. L. (2025). Topographic setting drives the imprint of the Madden–Julian Oscillation (MJO) on tree growth in the northern Sierra Nevada. International Journal of Climatology, e70162. https://doi.org/10.1002/joc.70162"
-  },
-  {
-    "objectID": "index.html#skills",
-    "href": "index.html#skills",
-    "title": "April Radford",
-    "section": "Skills",
-    "text": "Skills\nGIS and remote sensing: ArcGIS Pro, QGIS, ENVI, Google Earth Engine, UAS data collection\nProgramming: Python, R, machine learning, high performance computing\nField and lab: Forest ecology, dendrochronology, charcoal and pollen analysis\nCertifications: FAA Part 107 remote pilot"
-  },
-  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Publications and presentations",
@@ -83,25 +21,39 @@
     "text": "Selected presentations\n\nQuantifying forest health and mortality using imaging spectroscopy data from EMIT in the southern Rocky Mountains. American Geophysical Union, 2026\nMonitoring forest health and mortality using EMIT imaging spectroscopy data in the San Juan National Forest, Colorado. American Association of Geographers, March 2026\nDendrochronology of West Desert Utah Juniper. American Quaternary Association, August 2024"
   },
   {
-    "objectID": "projects1.html",
-    "href": "projects1.html",
-    "title": "Projects",
+    "objectID": "projects/juniper.html",
+    "href": "projects/juniper.html",
+    "title": "Utah juniper dendrochronology",
     "section": "",
-    "text": "Research projects in remote sensing and forest ecology.— title: “Projects” —\n\n\n\n\n\n\n\n\n\n\n\nForest structure and fire spread\n\n\nMSc thesis, in progress\n\n\n\n\n\n\n\n\n\nDetecting forest mortality from space\n\n\nEMIT imaging spectroscopy, San Juan National Forest\n\n\n\n\n\n\n\n\n\nUtah juniper dendrochronology\n\n\nTree-ring chronology from Utah’s West Desert\n\n\n\n\n\nNo matching items"
+    "text": "Collected, processed and crossdated Juniperus osteosperma samples to build a ring-width chronology."
   },
   {
-    "objectID": "projects/forest-mortality.html",
-    "href": "projects/forest-mortality.html",
-    "title": "Detecting forest mortality from space",
+    "objectID": "projects/juniper.html#approach",
+    "href": "projects/juniper.html#approach",
+    "title": "Utah juniper dendrochronology",
     "section": "",
-    "text": "Spectral unmixing of EMIT data to detect and quantify mortality and evaluate its environmental drivers."
+    "text": "Collected, processed and crossdated Juniperus osteosperma samples to build a ring-width chronology."
   },
   {
-    "objectID": "projects/forest-mortality.html#approach",
-    "href": "projects/forest-mortality.html#approach",
-    "title": "Detecting forest mortality from space",
+    "objectID": "projects/fire-spread.html",
+    "href": "projects/fire-spread.html",
+    "title": "Forest structure and fire spread",
     "section": "",
-    "text": "Spectral unmixing of EMIT data to detect and quantify mortality and evaluate its environmental drivers."
+    "text": "How does forest structure influence fire spread across British Columbia?"
+  },
+  {
+    "objectID": "projects/fire-spread.html#question",
+    "href": "projects/fire-spread.html#question",
+    "title": "Forest structure and fire spread",
+    "section": "",
+    "text": "How does forest structure influence fire spread across British Columbia?"
+  },
+  {
+    "objectID": "projects/fire-spread.html#finding-lidar-data-for-bc-fire-perimeters",
+    "href": "projects/fire-spread.html#finding-lidar-data-for-bc-fire-perimeters",
+    "title": "Forest structure and fire spread",
+    "section": "Finding LiDAR data for BC fire perimeters",
+    "text": "Finding LiDAR data for BC fire perimeters\nWhile in the early stages of this project, I built an R Shiny dashboard that looks up an NBAC fire by ID and year, maps its LidarBC airborne lidar tiles, and provides their download links.\n\nOpen the app in a new tab"
   },
   {
     "objectID": "cv.html",
@@ -146,38 +98,38 @@
     "text": "Awards\n\nUndergraduate Research Scholar Designation, Office of Undergraduate Research, University of Utah (2024)\nUndergraduate Research Opportunity Program Scholar, Office of Undergraduate Research, University of Utah (2023-2024)\nDean’s List, University of Utah (2020-2024)\nWilkes Scholar, Wilkes Center for Climate Science and Policy, University of Utah (2023)\nTuition Waiver Scholar, College of Social & Behavioral Science, University of Utah (2022–2023)\nBrian & Michele Haslam Scholar, Department of Geography, University of Utah (2022–2023)\nBright Futures Foundation Scholar, College of Social & Behavioral Science, University of Utah (2021–2022)\nSummer Program for Undergraduate Research Scholar, Office of Undergraduate Research, University of Utah (2021)"
   },
   {
-    "objectID": "projects/fire-spread.html",
-    "href": "projects/fire-spread.html",
-    "title": "Forest structure and fire spread",
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Featured Coursework",
     "section": "",
-    "text": "How does forest structure influence fire spread across British Columbia?"
+    "text": "Field Courses:\nGeospatial Field Methods – Salt Lake City, UT (University of Utah) Fall 2023\n\nUsed GPS/GNSS, unmanned aerial systems, and field surveying techniques \nCovered geospatial field instrumentation, data processing, spatial analysis and visualization using ESRI products, Agisoft, ENVI, Trimble, etc\n\nNorth American Dendroecological Fieldweek – Incline Village, NV July 2023\n\nCollected, processed and analyzed tree ring data to study climate history of North Lake Tahoe, NV\nIntensive, hands-on field training in dendrochronology and ecological field methods.\nUsed increment borers, crossdating techniques, and statistical analysis of tree-ring data.\n\nRange Creek Field School – Range Creek Canyon, UT (University of Utah) June 2022\n\nUsed paleoenvironmental and archaeological techniques including dendrochronology, packrat midden analysis, surveying and excavation"
   },
   {
-    "objectID": "projects/fire-spread.html#question",
-    "href": "projects/fire-spread.html#question",
-    "title": "Forest structure and fire spread",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "April Radford",
     "section": "",
-    "text": "How does forest structure influence fire spread across British Columbia?"
+    "text": "I am an MSc Geography student at the University of British Columbia, working in remote sensing and forest science."
   },
   {
-    "objectID": "projects/juniper.html",
-    "href": "projects/juniper.html",
-    "title": "Utah juniper dendrochronology",
-    "section": "",
-    "text": "Collected, processed and crossdated Juniperus osteosperma samples to build a ring-width chronology."
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "April Radford",
+    "section": "Education",
+    "text": "Education\nUniversity of British Columbia: MSc Geography (current)\nUniversity of Utah: BSc Geography, Summa Cum Laude (2020–2024)"
   },
   {
-    "objectID": "projects/juniper.html#approach",
-    "href": "projects/juniper.html#approach",
-    "title": "Utah juniper dendrochronology",
+    "objectID": "projects/forest-mortality.html",
+    "href": "projects/forest-mortality.html",
+    "title": "Detecting forest mortality from space",
     "section": "",
-    "text": "Collected, processed and crossdated Juniperus osteosperma samples to build a ring-width chronology."
+    "text": "Spectral unmixing of EMIT data to detect and quantify mortality and evaluate its environmental drivers."
   },
   {
-    "objectID": "projects/fire-spread.html#finding-lidar-data-for-bc-fire-perimeters",
-    "href": "projects/fire-spread.html#finding-lidar-data-for-bc-fire-perimeters",
-    "title": "Forest structure and fire spread",
-    "section": "Finding LiDAR data for BC fire perimeters",
-    "text": "Finding LiDAR data for BC fire perimeters\nWhile in the early stages of this project, I built an R Shiny dashboard that looks up an NBAC fire by ID and year, maps its LidarBC airborne lidar tiles, and provides their download links.\n\nOpen the app in a new tab"
+    "objectID": "projects/forest-mortality.html#approach",
+    "href": "projects/forest-mortality.html#approach",
+    "title": "Detecting forest mortality from space",
+    "section": "",
+    "text": "Spectral unmixing of EMIT data to detect and quantify mortality and evaluate its environmental drivers."
   }
 ]
